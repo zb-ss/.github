@@ -32,7 +32,7 @@ pipx install servonaut
 
 | Project | Description | Language | ★ |
 |---|---|---|--:|
-| [opencode-workflows](https://github.com/zb-ss/opencode-workflows) | Agents, commands and gate-driven development workflows (plan, implement, review) for OpenCode | TypeScript | 13 |
+| [opencode-workflows](https://github.com/zb-ss/opencode-workflows) | Agents, commands and gate-driven development workflows (plan, implement, review) for OpenCode | TypeScript | 14 |
 | [claude-plugin-workflow](https://github.com/zb-ss/claude-plugin-workflow) | Claude Code plugin that plans, implements, reviews and signs off code changes with a team of agents on tiered models | JavaScript | 1 |
 | [agent-group-mcp](https://github.com/zb-ss/agent-group-mcp) | agent-bus: a local MCP server and CLI that lets coding agents (Claude Code, Codex, OpenCode, Antigravity) message each other through a shared, persistent bus | Python |  |
 | [claude-plugin-git](https://github.com/zb-ss/claude-plugin-git) | Claude Code plugin with Git and GitHub workflow commands (commits, pull requests, reviews, releases) using the gh CLI |  |  |
